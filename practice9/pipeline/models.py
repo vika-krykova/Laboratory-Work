@@ -7,7 +7,7 @@ import scipy.sparse as sp
 from sklearn.feature_extraction.text import TfidfVectorizer
 
 log = logging.getLogger("recsys")
-ALPHA = 40.0     
+ALPHA = 40.0
 
 
 def positives(train, ds, thr):
@@ -55,11 +55,11 @@ class Content(Model):
         W = to_csr(u, i, v, ds)
         norm = np.asarray(W.sum(axis=1)).ravel()
         norm[norm == 0] = 1
-        self.W = sp.diags(1 / norm) @ W                   
+        self.W = sp.diags(1 / norm) @ W
         return self
 
     def score(self, users):
-        prof = self.W[users] @ self.X                         
+        prof = self.W[users] @ self.X
         return (prof @ self.X.T).toarray()
 
 
@@ -67,7 +67,7 @@ def build_tfidf(ds, max_features=10000, min_df=2):
     texts = ds.items["text"].values
     try:
         return TfidfVectorizer(max_features=max_features, min_df=min_df).fit_transform(texts).tocsr()
-    except ValueError:                                       
+    except ValueError:
         return TfidfVectorizer(max_features=max_features, min_df=1).fit_transform(texts).tocsr()
 
 
@@ -88,14 +88,14 @@ class SVDModel(Model):
                         "Для сдачи установите surprise!")
             return self._fallback(train, ds, lo, hi)
         data = SDataset.load_from_df(train[["user", "item", "rating"]], Reader(rating_scale=(lo, hi)))
-        ts = data.build_full_trainset()     
+        ts = data.build_full_trainset()
         algo = SVD(n_factors=self.f, n_epochs=self.ep, random_state=self.seed).fit(ts)
         self.mu = ts.global_mean
         self.bu = np.zeros(ds.n_users); self.bi = np.zeros(ds.n_items)
         self.P = np.zeros((ds.n_users, self.f)); self.Q = np.zeros((ds.n_items, self.f))
         for iu in ts.all_users():
             ru = ts.to_raw_uid(iu); self.bu[ru] = algo.bu[iu]; self.P[ru] = algo.pu[iu]
-        for ii in ts.all_items():                       
+        for ii in ts.all_items():
             ri = ts.to_raw_iid(ii); self.bi[ri] = algo.bi[ii]; self.Q[ri] = algo.qi[ii]
         return self
 
@@ -164,7 +164,7 @@ class ImplicitModel(Model):
 
     def fit(self, train, ds, thr):
         u, i, v = positives(train, ds, thr)
-        conf = to_csr(u, i, 1 + ALPHA * v, ds)                
+        conf = to_csr(u, i, 1 + ALPHA * v, ds)
         assert conf.format == "csr" and conf.shape == (ds.n_users, ds.n_items)
         try:
             if self.kind == "als":

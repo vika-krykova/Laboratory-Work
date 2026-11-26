@@ -1,11 +1,11 @@
 import numpy as np
 from sklearn.metrics import ndcg_score
 
-from recsys_lib.metrics import ranking_metrics, coverage
+from pipeline.metrics import coverage, ranking_metrics
 
 
 def test_known_example():
-    hits = np.array([[1, 0, 1]], dtype=bool)   
+    hits = np.array([[1, 0, 1]], dtype=bool)
     m = ranking_metrics(hits, [2], 3)
     assert np.isclose(m["precision"][0], 2 / 3)
     assert np.isclose(m["recall"][0], 1.0)
@@ -16,7 +16,8 @@ def test_known_example():
 def test_ndcg_matches_sklearn():
     hits = np.array([[0, 1, 0, 1, 0]], dtype=bool)
     ours = ranking_metrics(hits, [2], 5)["ndcg"][0]
-    true = np.array([[0, 1, 0, 1, 0]]); score = np.array([[5, 4, 3, 2, 1]])
+    true = np.array([[0, 1, 0, 1, 0]])
+    score = np.array([[5, 4, 3, 2, 1]])
     assert np.isclose(ours, ndcg_score(true, score))
 
 

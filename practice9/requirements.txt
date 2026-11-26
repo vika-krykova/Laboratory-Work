@@ -6,7 +6,7 @@ matplotlib==3.8.2
 scikit-surprise==1.1.4
 implicit==0.7.2
 pytest==7.4.4
-pandera==0.18.0
 SQLAlchemy==1.4.51
 psycopg2-binary==2.9.9
-multimethod==1.9.1
+PyYAML==6.0.1
+requests==2.32.3

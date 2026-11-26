@@ -1,8 +1,46 @@
 dataset: movielens
+schedule: "0 3 * * *"
+
+source:
+  mode: download
+  url: https://files.grouplens.org/datasets/movielens/ml-latest-small.zip
+  local_dir: data/local_source
+  timeout_s: 30
+  attempts: 3
+  backoff_s: 2
+  synthetic:
+    n_users: 120
+    n_movies: 150
+    seed: 0
+
 paths:
-  raw_data: /tmp/ml-data
-  results: /tmp/results
-  quarantine: /tmp/quarantine
-limits:
-  k_metric: 5
-  min_interactions: 1
+  data_dir: data
+  reports_dir: reports
+
+validation:
+  max_bad_share: 0.5
+  warn_quarantine_share: 0.01
+  min_rows: 100
+
+recommend:
+  models: all
+  k: [5, 10]
+  n_test: 5
+  min_history: 10
+  min_interactions: 5
+  rel_threshold: 4.0
+  factors: 50
+  seed: 42
+  mmr: []
+
+cost:
+  cpu_hour_rub: 5.0
+
+owners:
+  collect: student
+  clean: student
+  enrich: student
+  train: student
+  load: student
+  report: student
+  notify: student

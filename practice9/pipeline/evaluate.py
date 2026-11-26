@@ -8,7 +8,7 @@ from . import metrics as M
 
 def recommend_all(model, users, seen, n_cand, pop, batch=512):
     out = np.empty((len(users), n_cand), dtype=np.int64)
-    tie = 1e-9 * pop / max(pop.max(), 1)                  
+    tie = 1e-9 * pop / max(pop.max(), 1)
     for s in range(0, len(users), batch):
         u = users[s:s + batch]
         S = np.asarray(model.score(u), dtype=np.float64) + tie[None, :]

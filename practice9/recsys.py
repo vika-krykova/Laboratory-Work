@@ -10,7 +10,7 @@ import time
 from importlib import metadata
 from pathlib import Path
 
-os.environ.setdefault("OPENBLAS_NUM_THREADS", "1")     
+os.environ.setdefault("OPENBLAS_NUM_THREADS", "1")
 os.environ.setdefault("OMP_NUM_THREADS", "1")
 
 import numpy as np
@@ -18,6 +18,7 @@ import pandas as pd
 
 from pipeline import data as D
 from pipeline import eda, evaluate as E, metrics as M, models as MD
+from pipeline.schemas import EmptyResult
 
 log = logging.getLogger("recsys")
 MODELS = ["popular", "content", "svd", "als"]
@@ -33,7 +34,7 @@ def versions():
     return out
 
 
-def parse():
+def parse(argv=None):
     a = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     a.add_argument("--dataset", required=True, choices=["movielens", "lastfm", "amazon"])
     a.add_argument("--path", required=True, help="папка (movielens/lastfm) или файл отзывов jsonl[.gz] (amazon)")
@@ -53,12 +54,12 @@ def parse():
     a.add_argument("--segment-threshold", type=int, help="граница light/heavy по числу train-взаимодействий (по умолчанию медиана)")
     a.add_argument("--mmr", type=float, nargs="*", default=[], help="значения lambda для MMR-переранжирования")
     a.add_argument("--cases", type=int, default=2, help="сколько пользователей выгрузить для ручного разбора")
-    a.add_argument("--sample-users", type=int, default=20, help="сколько пользователей попадёт в recs.json")
-    return a.parse_args()
+    a.add_argument("--sample-users", type=int, default=20, help="сколько пользователей попадет в recs.json")
+    return a.parse_args(argv)
 
 
-def main():
-    args = parse()
+def main(argv=None):
+    args = parse(argv)
     logging.basicConfig(level=logging.INFO, format="%(asctime)s %(message)s", datefmt="%H:%M:%S")
     out = Path(args.output); out.mkdir(parents=True, exist_ok=True)
     np.random.seed(args.seed)
@@ -79,7 +80,9 @@ def main():
 
     rel = E.relevant_matrix(test, ds, args.rel_threshold)
     n_rel_all = np.asarray(rel.sum(1)).ravel()
-    users = np.flatnonzero(n_rel_all > 0)                     
+    users = np.flatnonzero(n_rel_all > 0)
+    if len(users) == 0:
+        raise EmptyResult("EMPTY_INPUT: пустой результат, нет пользователей с релевантными объектами в тесте")
     seen = MD.to_csr(train["user"].values, train["item"].values, np.ones(len(train)), ds)
     seen.data[:] = 1
     ntrain = np.bincount(train["user"], minlength=ds.n_users)
@@ -95,9 +98,9 @@ def main():
     cats = [set(c.split("|")) - {""} or {"?"} for c in ds.items["category"]]
     item_users = np.asarray(seen.sum(0)).ravel()
     pop = np.bincount(train["item"], minlength=ds.n_items).astype(float)
-    
+
     kmax = max(args.k)
-    kmax = min(kmax, ds.n_items) 
+    kmax = min(kmax, ds.n_items)
     n_cand = max(kmax, 50) if args.mmr else kmax
 
     rng = np.random.default_rng(args.seed)
@@ -162,7 +165,7 @@ def main():
 
 def write_cases(out, ds, train, test, users, all_recs, idx, rel, k, thr):
     L = [f"# Ручной разбор ({ds.name}, top-{k})\n",
-         "Для каждого пользователя ниже напишите в отчёте: согласны ли вы с рекомендациями и почему.\n"]
+         "Для каждого пользователя ниже напишите в отчете: согласны ли вы с рекомендациями и почему.\n"]
     for i in idx:
         u = users[i]
         h = train[train.user == u].sort_values("rating", ascending=False).head(15)
