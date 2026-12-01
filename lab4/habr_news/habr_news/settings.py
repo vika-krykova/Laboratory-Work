@@ -3,8 +3,6 @@ BOT_NAME = "habr_news"
 SPIDER_MODULES = ["habr_news.spiders"]
 NEWSPIDER_MODULE = "habr_news.spiders"
 
-ADDONS = {}
-
 ROBOTSTXT_OBEY = True
 
 CONCURRENT_REQUESTS_PER_DOMAIN = 1
@@ -26,17 +24,13 @@ FEED_EXPORT_ENCODING = "utf-8"
 RETRY_ENABLED = True
 RETRY_TIMES = 3
 RETRY_HTTP_CODES = [500, 502, 503, 504, 429]
+RETRY_PRIORITY_ADJUSTMENT = -1
 
 RANDOMIZE_DOWNLOAD_DELAY = True
 
 CONCURRENT_REQUESTS = 8
 
 LOG_LEVEL = "INFO"
-
-DOWNLOAD_HANDLERS = {
-    "http": "scrapy_playwright.handler.ScrapyPlaywrightDownloadHandler",
-    "https": "scrapy_playwright.handler.ScrapyPlaywrightDownloadHandler",
-}
 
 TWISTED_REACTOR = "twisted.internet.asyncioreactor.AsyncioSelectorReactor"
 

@@ -1,0 +1,278 @@
+[
+  {
+    "topic": 1,
+    "label": "Спортивные майки (Tanks)",
+    "words": [
+      {
+        "word": "tank",
+        "weight": 2.736211306974735
+      },
+      {
+        "word": "variable",
+        "weight": 0.6114693675462665
+      },
+      {
+        "word": "fitness",
+        "weight": 0.5468704394388011
+      },
+      {
+        "word": "gym",
+        "weight": 0.4813820944546273
+      },
+      {
+        "word": "endurance",
+        "weight": 0.29833519836673666
+      },
+      {
+        "word": "weather",
+        "weight": 0.12614586948406575
+      },
+      {
+        "word": "compete",
+        "weight": 0.12171642018746744
+      },
+      {
+        "word": "cooltech",
+        "weight": 0.10774138643394243
+      },
+      {
+        "word": "helios",
+        "weight": 0.07561089137825079
+      },
+      {
+        "word": "capri",
+        "weight": 0.023683412396985893
+      }
+    ]
+  },
+  {
+    "topic": 2,
+    "label": "Брюки и штаны для йоги/фитнеса",
+    "words": [
+      {
+        "word": "pant",
+        "weight": 1.5535314167794216
+      },
+      {
+        "word": "yoga",
+        "weight": 0.6719436400879517
+      },
+      {
+        "word": "variable",
+        "weight": 0.3263723520388094
+      },
+      {
+        "word": "gym",
+        "weight": 0.23402379761808445
+      },
+      {
+        "word": "parachute",
+        "weight": 0.14794041428229635
+      },
+      {
+        "word": "sport",
+        "weight": 0.11110455340618407
+      },
+      {
+        "word": "simple",
+        "weight": 0.11015546573690001
+      },
+      {
+        "word": "sprite",
+        "weight": 0.09746731127039099
+      },
+      {
+        "word": "track",
+        "weight": 0.08973953863080819
+      },
+      {
+        "word": "lumatech",
+        "weight": 0.08605079033583735
+      }
+    ]
+  },
+  {
+    "topic": 3,
+    "label": "Футболки (Tees)",
+    "words": [
+      {
+        "word": "tee",
+        "weight": 1.387024942910673
+      },
+      {
+        "word": "fitness",
+        "weight": 0.35499770880401793
+      },
+      {
+        "word": "variable",
+        "weight": 0.3493953814438324
+      },
+      {
+        "word": "endurance",
+        "weight": 0.25554312884086094
+      },
+      {
+        "word": "neck",
+        "weight": 0.22412068074349636
+      },
+      {
+        "word": "evercool",
+        "weight": 0.19134353154212738
+      },
+      {
+        "word": "lumatech",
+        "weight": 0.1600728197508015
+      },
+      {
+        "word": "heattec",
+        "weight": 0.1545079818419752
+      },
+      {
+        "word": "gym",
+        "weight": 0.1437325054818344
+      },
+      {
+        "word": "sleeve",
+        "weight": 0.12848443489358435
+      }
+    ]
+  },
+  {
+    "topic": 4,
+    "label": "Шорты",
+    "words": [
+      {
+        "word": "short",
+        "weight": 1.3771485393504237
+      },
+      {
+        "word": "running",
+        "weight": 0.6063304305725882
+      },
+      {
+        "word": "yoga",
+        "weight": 0.34518001935128484
+      },
+      {
+        "word": "variable",
+        "weight": 0.310373012991926
+      },
+      {
+        "word": "fitness",
+        "weight": 0.14419813129931344
+      },
+      {
+        "word": "drawstring",
+        "weight": 0.14066429376793382
+      },
+      {
+        "word": "compression",
+        "weight": 0.11131364295291041
+      },
+      {
+        "word": "gym",
+        "weight": 0.09471947600213437
+      },
+      {
+        "word": "sports",
+        "weight": 0.07650825110507187
+      },
+      {
+        "word": "purpose",
+        "weight": 0.07539526160611823
+      }
+    ]
+  },
+  {
+    "topic": 5,
+    "label": "Худи и свитшоты",
+    "words": [
+      {
+        "word": "hoodie",
+        "weight": 1.3763476206862746
+      },
+      {
+        "word": "pullover",
+        "weight": 0.5265298094055547
+      },
+      {
+        "word": "variable",
+        "weight": 0.4045079193320448
+      },
+      {
+        "word": "sweatshirt",
+        "weight": 0.1499466943918217
+      },
+      {
+        "word": "compete",
+        "weight": 0.10802579834192903
+      },
+      {
+        "word": "active",
+        "weight": 0.09398508361192474
+      },
+      {
+        "word": "neck",
+        "weight": 0.08734207991802251
+      },
+      {
+        "word": "trek",
+        "weight": 0.08446476455006481
+      },
+      {
+        "word": "full",
+        "weight": 0.06840593714037006
+      },
+      {
+        "word": "capri",
+        "weight": 0.06658191965811971
+      }
+    ]
+  },
+  {
+    "topic": 6,
+    "label": "Куртки и ветровки",
+    "words": [
+      {
+        "word": "jacket",
+        "weight": 1.4861610558431004
+      },
+      {
+        "word": "variable",
+        "weight": 0.34767801332495546
+      },
+      {
+        "word": "yoga",
+        "weight": 0.1711154474548803
+      },
+      {
+        "word": "zip",
+        "weight": 0.13199436460290023
+      },
+      {
+        "word": "fleece",
+        "weight": 0.11264106643812064
+      },
+      {
+        "word": "elements",
+        "weight": 0.11264106643812062
+      },
+      {
+        "word": "tone",
+        "weight": 0.09561661962723458
+      },
+      {
+        "word": "trek",
+        "weight": 0.08800221306383067
+      },
+      {
+        "word": "full",
+        "weight": 0.07851745100439972
+      },
+      {
+        "word": "pullover",
+        "weight": 0.07791238273458348
+      }
+    ]
+  }
+]
