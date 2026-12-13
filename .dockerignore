@@ -1,0 +1,24 @@
+# кэши и артефакты прогона
+work/
+outputs/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# git и окружение разработчика
+.git/
+.gitignore
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+
+# прочее
+*.log
+.DS_Store

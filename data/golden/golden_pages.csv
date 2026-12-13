@@ -1,0 +1,11 @@
+doc,page,page_type,style,source
+doc_bs_mixed_para,2,digital,ruled,manual
+invoice_missing_total,1,digital,borderless,manual
+doc_note_disclosure,1,digital,ruled,manual
+doc_inv_usd_0,1,digital,ruled,manual
+doc_inv_gbp_3,1,digital,ruled,manual
+doc_ablation_dpi_450,1,scan,borderless,manual
+doc_ablation_dpi_250,1,scan,borderless,manual
+doc_bs_myr,1,scan,borderless,manual
+doc_adv_rot_07_gene_90deg,1,scan,borderless,manual
+doc_ablation_dpi_144,1,scan,borderless,manual

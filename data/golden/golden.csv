@@ -1,0 +1,482 @@
+doc,page,table_idx,row,col,rowspan,colspan,text
+doc_bs_mixed_para,2,0,0,0,1,1,2. P
+doc_bs_mixed_para,2,0,1,0,1,1,2. P 3. In
+doc_bs_mixed_para,2,0,2,0,1,1,3. In
+doc_bs_mixed_para,2,0,3,0,1,1,3. In The
+doc_bs_mixed_para,2,0,4,0,1,1,The
+invoice_missing_total,1,0,0,0,1,1,INVOICE
+invoice_missing_total,1,0,1,0,1,1,INVOICE Invoice Num
+invoice_missing_total,1,0,2,0,1,1,Invoice Numb
+invoice_missing_total,1,0,3,0,1,1,Invoice Num Invoice Dat
+invoice_missing_total,1,0,4,0,1,1,Invoice Date
+invoice_missing_total,1,0,5,0,1,1,Invoice Dat From: Stark
+invoice_missing_total,1,0,6,0,1,1,From: Stark
+invoice_missing_total,1,0,7,0,1,1,From: Stark Currency: U
+invoice_missing_total,1,0,8,0,1,1,Currency: US
+invoice_missing_total,1,0,9,0,1,1,Currency: U Description
+invoice_missing_total,1,0,10,0,1,1,Description
+invoice_missing_total,1,0,11,0,1,1,Description Servo motor
+invoice_missing_total,1,0,12,0,1,1,Servo motor
+invoice_missing_total,1,0,13,0,1,1,Servo motor Subtotal: $
+invoice_missing_total,1,0,14,0,1,1,Subtotal: $1
+invoice_missing_total,1,0,15,0,1,1,Subtotal: $ Tax (10%):
+invoice_missing_total,1,0,16,0,1,1,Tax (10%): $
+doc_note_disclosure,1,0,0,0,1,1,
+doc_note_disclosure,1,0,0,1,1,1,
+doc_note_disclosure,1,0,0,2,1,1,No
+doc_note_disclosure,1,0,0,3,1,1,ote 5 — Borrowin
+doc_note_disclosure,1,0,0,4,1,1,ngs
+doc_note_disclosure,1,0,0,5,1,1,
+doc_note_disclosure,1,0,1,0,1,1,
+doc_note_disclosure,1,0,1,1,1,1,
+doc_note_disclosure,1,0,1,2,1,1,
+doc_note_disclosure,1,0,1,3,1,1,Ember Solutions Pte Ltd
+doc_note_disclosure,1,0,1,4,1,1,
+doc_note_disclosure,1,0,1,5,1,1,
+doc_note_disclosure,1,0,2,0,1,1,orrowings ar
+doc_note_disclosure,1,0,2,1,1,1,re me
+doc_note_disclosure,1,0,2,2,1,1,easured at cost less accumulated
+doc_note_disclosure,1,0,2,3,1,1,Ember Solutions Pte Ltd depreciation and impairmen
+doc_note_disclosure,1,0,2,4,1,1,nt losses.
+doc_note_disclosure,1,0,2,5,1,1,
+doc_note_disclosure,1,0,3,0,1,1,orrowings ar
+doc_note_disclosure,1,0,3,1,1,1,re me
+doc_note_disclosure,1,0,3,2,1,1,easured at cost less accumulated d
+doc_note_disclosure,1,0,3,3,1,1,depreciation and impairmen
+doc_note_disclosure,1,0,3,4,1,1,nt losses.
+doc_note_disclosure,1,0,3,5,1,1,
+doc_note_disclosure,1,0,4,0,1,1,orrowings ar
+doc_note_disclosure,1,0,4,1,1,1,re me
+doc_note_disclosure,1,0,4,2,1,1,easured at cost less accumulated
+doc_note_disclosure,1,0,4,3,1,1,depreciation and impairmen
+doc_note_disclosure,1,0,4,4,1,1,nt losses. 2024
+doc_note_disclosure,1,0,4,5,1,1,2023
+doc_note_disclosure,1,0,5,0,1,1,
+doc_note_disclosure,1,0,5,1,1,1,
+doc_note_disclosure,1,0,5,2,1,1,
+doc_note_disclosure,1,0,5,3,1,1,
+doc_note_disclosure,1,0,5,4,1,1,2024
+doc_note_disclosure,1,0,5,5,1,1,2023
+doc_note_disclosure,1,0,6,0,1,1,Borrowings
+doc_note_disclosure,1,0,6,1,1,1,item
+doc_note_disclosure,1,0,6,2,1,1,1
+doc_note_disclosure,1,0,6,3,1,1,
+doc_note_disclosure,1,0,6,4,1,1,"2024 27,930,377"
+doc_note_disclosure,1,0,6,5,1,1,"2023 26,696,172"
+doc_note_disclosure,1,0,7,0,1,1,Borrowings i
+doc_note_disclosure,1,0,7,1,1,1,item 1
+doc_note_disclosure,1,0,7,2,1,1,1
+doc_note_disclosure,1,0,7,3,1,1,
+doc_note_disclosure,1,0,7,4,1,1,"27,930,377"
+doc_note_disclosure,1,0,7,5,1,1,"26,696,172"
+doc_note_disclosure,1,0,8,0,1,1,Borrowings Borrowings
+doc_note_disclosure,1,0,8,1,1,1,item item
+doc_note_disclosure,1,0,8,2,1,1,1 2
+doc_note_disclosure,1,0,8,3,1,1,
+doc_note_disclosure,1,0,8,4,1,1,"27,930,377 29,306,898"
+doc_note_disclosure,1,0,8,5,1,1,"26,696,172 17,540,991"
+doc_note_disclosure,1,0,9,0,1,1,Borrowings i
+doc_note_disclosure,1,0,9,1,1,1,item 2
+doc_note_disclosure,1,0,9,2,1,1,2
+doc_note_disclosure,1,0,9,3,1,1,
+doc_note_disclosure,1,0,9,4,1,1,"29,306,898"
+doc_note_disclosure,1,0,9,5,1,1,"17,540,991"
+doc_note_disclosure,1,0,10,0,1,1,Borrowings Borrowings
+doc_note_disclosure,1,0,10,1,1,1,item item
+doc_note_disclosure,1,0,10,2,1,1,2 3
+doc_note_disclosure,1,0,10,3,1,1,
+doc_note_disclosure,1,0,10,4,1,1,"29,306,898 3,470,042"
+doc_note_disclosure,1,0,10,5,1,1,"17,540,991 15,035,773"
+doc_note_disclosure,1,0,11,0,1,1,Borrowings i
+doc_note_disclosure,1,0,11,1,1,1,item 3
+doc_note_disclosure,1,0,11,2,1,1,3
+doc_note_disclosure,1,0,11,3,1,1,
+doc_note_disclosure,1,0,11,4,1,1,"3,470,042"
+doc_note_disclosure,1,0,11,5,1,1,"15,035,773"
+doc_note_disclosure,1,0,12,0,1,1,Borrowings Borrowings
+doc_note_disclosure,1,0,12,1,1,1,item item
+doc_note_disclosure,1,0,12,2,1,1,3 4
+doc_note_disclosure,1,0,12,3,1,1,
+doc_note_disclosure,1,0,12,4,1,1,"3,470,042 17,309,374"
+doc_note_disclosure,1,0,12,5,1,1,"15,035,773 12,377,500"
+doc_note_disclosure,1,0,13,0,1,1,Borrowings i
+doc_note_disclosure,1,0,13,1,1,1,item 4
+doc_note_disclosure,1,0,13,2,1,1,4
+doc_note_disclosure,1,0,13,3,1,1,
+doc_note_disclosure,1,0,13,4,1,1,"17,309,374"
+doc_note_disclosure,1,0,13,5,1,1,"12,377,500"
+doc_note_disclosure,1,0,14,0,1,1,Borrowings Borrowings
+doc_note_disclosure,1,0,14,1,1,1,item item
+doc_note_disclosure,1,0,14,2,1,1,4 5
+doc_note_disclosure,1,0,14,3,1,1,
+doc_note_disclosure,1,0,14,4,1,1,"17,309,374 27,211,024"
+doc_note_disclosure,1,0,14,5,1,1,"12,377,500 24,320,244"
+doc_note_disclosure,1,0,15,0,1,1,Borrowings i
+doc_note_disclosure,1,0,15,1,1,1,item 5
+doc_note_disclosure,1,0,15,2,1,1,5
+doc_note_disclosure,1,0,15,3,1,1,
+doc_note_disclosure,1,0,15,4,1,1,"27,211,024"
+doc_note_disclosure,1,0,15,5,1,1,"24,320,244"
+doc_note_disclosure,1,0,16,0,1,1,Borrowings Borrowings
+doc_note_disclosure,1,0,16,1,1,1,item item
+doc_note_disclosure,1,0,16,2,1,1,5 6
+doc_note_disclosure,1,0,16,3,1,1,
+doc_note_disclosure,1,0,16,4,1,1,"27,211,024 27,180,168"
+doc_note_disclosure,1,0,16,5,1,1,"24,320,244 24,123,931"
+doc_note_disclosure,1,0,17,0,1,1,Borrowings i
+doc_note_disclosure,1,0,17,1,1,1,item 6
+doc_note_disclosure,1,0,17,2,1,1,6
+doc_note_disclosure,1,0,17,3,1,1,
+doc_note_disclosure,1,0,17,4,1,1,"27,180,168"
+doc_note_disclosure,1,0,17,5,1,1,"24,123,931"
+doc_note_disclosure,1,0,18,0,1,1,Borrowings Total
+doc_note_disclosure,1,0,18,1,1,1,item
+doc_note_disclosure,1,0,18,2,1,1,6
+doc_note_disclosure,1,0,18,3,1,1,
+doc_note_disclosure,1,0,18,4,1,1,"27,180,168 132,407,883"
+doc_note_disclosure,1,0,18,5,1,1,"24,123,931 130,677,812"
+doc_note_disclosure,1,0,19,0,1,1,Total
+doc_note_disclosure,1,0,19,1,1,1,
+doc_note_disclosure,1,0,19,2,1,1,
+doc_note_disclosure,1,0,19,3,1,1,1
+doc_note_disclosure,1,0,19,4,1,1,"132,407,883 1"
+doc_note_disclosure,1,0,19,5,1,1,"130,677,812"
+doc_note_disclosure,1,0,20,0,1,1,Total ee Note 6 for re
+doc_note_disclosure,1,0,20,1,1,1,elated
+doc_note_disclosure,1,0,20,2,1,1,party disclosures.
+doc_note_disclosure,1,0,20,3,1,1,
+doc_note_disclosure,1,0,20,4,1,1,"132,407,883"
+doc_note_disclosure,1,0,20,5,1,1,"130,677,812"
+doc_note_disclosure,1,0,21,0,1,1,ee Note 6 for re
+doc_note_disclosure,1,0,21,1,1,1,elated
+doc_note_disclosure,1,0,21,2,1,1,party disclosures.
+doc_note_disclosure,1,0,21,3,1,1,
+doc_note_disclosure,1,0,21,4,1,1,
+doc_note_disclosure,1,0,21,5,1,1,
+doc_inv_usd_0,1,0,0,0,1,1,#
+doc_inv_usd_0,1,0,0,1,1,1,Description
+doc_inv_usd_0,1,0,0,2,1,1,Qty
+doc_inv_usd_0,1,0,0,3,1,1,Unit Price
+doc_inv_usd_0,1,0,0,4,1,1,Amount
+doc_inv_usd_0,1,0,1,0,1,1,1
+doc_inv_usd_0,1,0,1,1,1,1,Data Migration Service
+doc_inv_usd_0,1,0,1,2,1,1,7
+doc_inv_usd_0,1,0,1,3,1,1,"$2,777.00"
+doc_inv_usd_0,1,0,1,4,1,1,"$19,439.00"
+doc_inv_gbp_3,1,0,0,0,1,1,#
+doc_inv_gbp_3,1,0,0,1,1,1,Description
+doc_inv_gbp_3,1,0,0,2,1,1,Qty
+doc_inv_gbp_3,1,0,0,3,1,1,Unit Price
+doc_inv_gbp_3,1,0,0,4,1,1,Amount
+doc_ablation_dpi_450,1,0,0,0,1,1,1
+doc_ablation_dpi_450,1,0,1,0,1,1,2
+doc_ablation_dpi_450,1,0,2,0,1,1,3
+doc_ablation_dpi_450,1,0,3,0,1,1,
+doc_ablation_dpi_450,1,0,4,0,1,1,
+doc_ablation_dpi_450,1,0,5,0,1,1,
+doc_ablation_dpi_250,1,0,0,0,1,1,1
+doc_ablation_dpi_250,1,0,1,0,1,1,2
+doc_ablation_dpi_250,1,0,2,0,1,1,3
+doc_ablation_dpi_250,1,0,3,0,1,1,4
+doc_ablation_dpi_250,1,0,4,0,1,1,
+doc_ablation_dpi_250,1,0,5,0,1,1,
+doc_ablation_dpi_250,1,0,6,0,1,1,
+doc_adv_rot_07_gene_90deg,1,0,0,0,8,45,".. . i a * ler = fo * Dill 8 Pe] Le Let la eae ES ar dae la ” Tig be Be £ : Pes ee & |. 2/2) | | . ~ To ols ~~ oio] so. mae wt a q band ae 2] | 3 Z|. | = ale i oi’ 1. milo]. a |e i © = 3 a 7 [8/2 8/8) JES}. |. RY a N Ss = J sigsis . y 2 of Sisis 8/8. ea dst 8 ye eyo} fs ee 2 RIS 6/= oe . ne fea = EJ 2 ; : : —— - - ten : - q ols]: . 38 218] 213] 2] | al oi 3 8; =| 2 |] 2 : 8S 2] 8] ] Os. 3 il We es et 3 8 “1s : 7S | ee | yi 5 Fy a] Ls “oO =} =| 2 = T = = Bs. a 21 818] 2/2] Wa é ‘Isl gis 8 oe d bg 3 Sis| ey: 8 = . 4 : 4 2 . é amg 32 ole fo BE 2/3 2 = 1 . a Fos Ss eS — jay] - = = A ‘ i “ i QO “|: 2 ' . i: ; : | : ; ral ee 2 & |x if a Jodo ela: i le. ‘Tele Ve i > ©. TE) ES 1812/8 | 2 : ine 3 an Fis | S19 3 12 wo pa pe ell le fl i : ; 2 7,5 S75 S575"
+doc_adv_rot_07_gene_90deg,1,0,1,1,1,1,: 3
+doc_adv_rot_07_gene_90deg,1,0,1,2,1,1,= +.
+doc_adv_rot_07_gene_90deg,1,0,1,3,1,1,g
+doc_adv_rot_07_gene_90deg,1,0,1,4,1,1,wo +
+doc_adv_rot_07_gene_90deg,1,0,1,5,1,1,ire) red o
+doc_adv_rot_07_gene_90deg,1,0,1,6,1,1,8 g
+doc_adv_rot_07_gene_90deg,1,0,1,7,1,1,<< =
+doc_adv_rot_07_gene_90deg,1,0,1,8,1,1,= a = Q
+doc_adv_rot_07_gene_90deg,1,0,1,9,1,1,ba x bad
+doc_adv_rot_07_gene_90deg,1,0,1,10,1,1,= = ~~ oa a
+doc_adv_rot_07_gene_90deg,1,0,1,11,1,1,re) 4 o
+doc_adv_rot_07_gene_90deg,1,0,1,12,1,1,8 N N
+doc_adv_rot_07_gene_90deg,1,0,1,13,1,1,pe
+doc_adv_rot_07_gene_90deg,1,0,1,14,1,1,Ss ba = =
+doc_adv_rot_07_gene_90deg,1,0,1,15,1,1,a 3 & B
+doc_adv_rot_07_gene_90deg,1,0,1,16,1,1,x 8
+doc_adv_rot_07_gene_90deg,1,0,1,17,1,1,g
+doc_adv_rot_07_gene_90deg,1,0,1,18,1,1,x 3 =
+doc_adv_rot_07_gene_90deg,1,0,1,19,1,1,=
+doc_adv_rot_07_gene_90deg,1,0,1,20,1,1,+ +
+doc_adv_rot_07_gene_90deg,1,0,1,21,1,1,g a
+doc_adv_rot_07_gene_90deg,1,0,1,22,1,1,= ~~
+doc_adv_rot_07_gene_90deg,1,0,1,23,1,1,8 3
+doc_adv_rot_07_gene_90deg,1,0,1,24,1,1,g
+doc_adv_rot_07_gene_90deg,1,0,1,25,1,1,= 2 4 ae
+doc_adv_rot_07_gene_90deg,1,0,1,26,1,1,g Ss g o
+doc_adv_rot_07_gene_90deg,1,0,1,27,1,1,3 o
+doc_adv_rot_07_gene_90deg,1,0,1,28,1,1,& =
+doc_adv_rot_07_gene_90deg,1,0,1,29,1,1,st = ben 5
+doc_adv_rot_07_gene_90deg,1,0,1,30,1,1,B N 2
+doc_adv_rot_07_gene_90deg,1,0,1,31,1,1,3 &
+doc_adv_rot_07_gene_90deg,1,0,1,32,1,1,5 Se a
+doc_adv_rot_07_gene_90deg,1,0,1,33,1,1,o & — B NX.
+doc_adv_rot_07_gene_90deg,1,0,1,34,1,1,2 wo
+doc_adv_rot_07_gene_90deg,1,0,1,35,1,1,a =
+doc_adv_rot_07_gene_90deg,1,0,1,36,1,1,= 2 a & a
+doc_adv_rot_07_gene_90deg,1,0,1,37,1,1,
+doc_adv_rot_07_gene_90deg,1,0,1,38,1,1,8 Ra
+doc_adv_rot_07_gene_90deg,1,0,1,39,1,1,Ba 8
+doc_adv_rot_07_gene_90deg,1,0,1,40,1,1,8 av
+doc_adv_rot_07_gene_90deg,1,0,1,41,1,1,8 8 x
+doc_adv_rot_07_gene_90deg,1,0,1,42,1,1,~~ NM eo +
+doc_adv_rot_07_gene_90deg,1,0,1,43,1,1,wo N
+doc_adv_rot_07_gene_90deg,1,0,1,44,1,1,&. Red ~ = S
+doc_adv_rot_07_gene_90deg,1,0,2,1,1,1,
+doc_adv_rot_07_gene_90deg,1,0,2,2,1,1,
+doc_adv_rot_07_gene_90deg,1,0,2,3,1,1,=
+doc_adv_rot_07_gene_90deg,1,0,2,4,1,1,a
+doc_adv_rot_07_gene_90deg,1,0,2,5,1,1,i S wo N:
+doc_adv_rot_07_gene_90deg,1,0,2,6,1,1,3B
+doc_adv_rot_07_gene_90deg,1,0,2,7,1,1,8 om
+doc_adv_rot_07_gene_90deg,1,0,2,8,1,1,
+doc_adv_rot_07_gene_90deg,1,0,2,9,1,1,
+doc_adv_rot_07_gene_90deg,1,0,2,10,1,1,g
+doc_adv_rot_07_gene_90deg,1,0,2,11,1,1,
+doc_adv_rot_07_gene_90deg,1,0,2,12,1,1,
+doc_adv_rot_07_gene_90deg,1,0,2,13,1,1,
+doc_adv_rot_07_gene_90deg,1,0,2,14,1,1,x ei = Te
+doc_adv_rot_07_gene_90deg,1,0,2,15,1,1,x & oo =
+doc_adv_rot_07_gene_90deg,1,0,2,16,1,1,
+doc_adv_rot_07_gene_90deg,1,0,2,17,1,1,oO bac -
+doc_adv_rot_07_gene_90deg,1,0,2,18,1,1,oO
+doc_adv_rot_07_gene_90deg,1,0,2,19,1,1,
+doc_adv_rot_07_gene_90deg,1,0,2,20,1,1,fal 2 Q
+doc_adv_rot_07_gene_90deg,1,0,2,21,1,1,= -_
+doc_adv_rot_07_gene_90deg,1,0,2,22,1,1,bi ~ a
+doc_adv_rot_07_gene_90deg,1,0,2,23,1,1,@
+doc_adv_rot_07_gene_90deg,1,0,2,24,1,1,i
+doc_adv_rot_07_gene_90deg,1,0,2,25,1,1,2
+doc_adv_rot_07_gene_90deg,1,0,2,26,1,1,
+doc_adv_rot_07_gene_90deg,1,0,2,27,1,1,g = o
+doc_adv_rot_07_gene_90deg,1,0,2,28,1,1,8 2 = =
+doc_adv_rot_07_gene_90deg,1,0,2,29,1,1,z
+doc_adv_rot_07_gene_90deg,1,0,2,30,1,1,
+doc_adv_rot_07_gene_90deg,1,0,2,31,1,1,
+doc_adv_rot_07_gene_90deg,1,0,2,32,1,1,%
+doc_adv_rot_07_gene_90deg,1,0,2,33,1,1,8 wo i o
+doc_adv_rot_07_gene_90deg,1,0,2,34,1,1,—
+doc_adv_rot_07_gene_90deg,1,0,2,35,1,1,
+doc_adv_rot_07_gene_90deg,1,0,2,36,1,1,QD s +
+doc_adv_rot_07_gene_90deg,1,0,2,37,1,1,o = pa
+doc_adv_rot_07_gene_90deg,1,0,2,38,1,1,
+doc_adv_rot_07_gene_90deg,1,0,2,39,1,1,
+doc_adv_rot_07_gene_90deg,1,0,2,40,1,1,g a &
+doc_adv_rot_07_gene_90deg,1,0,2,41,1,1,
+doc_adv_rot_07_gene_90deg,1,0,2,42,1,1,—
+doc_adv_rot_07_gene_90deg,1,0,2,43,1,1,3 =
+doc_adv_rot_07_gene_90deg,1,0,2,44,1,1,
+doc_adv_rot_07_gene_90deg,1,0,3,1,1,1,6
+doc_adv_rot_07_gene_90deg,1,0,3,2,1,1,
+doc_adv_rot_07_gene_90deg,1,0,3,3,1,1,
+doc_adv_rot_07_gene_90deg,1,0,3,4,1,1,a 8
+doc_adv_rot_07_gene_90deg,1,0,3,5,1,1,
+doc_adv_rot_07_gene_90deg,1,0,3,6,1,1,
+doc_adv_rot_07_gene_90deg,1,0,3,7,1,1,
+doc_adv_rot_07_gene_90deg,1,0,3,8,1,1,— = ba
+doc_adv_rot_07_gene_90deg,1,0,3,9,1,1,
+doc_adv_rot_07_gene_90deg,1,0,3,10,1,1,
+doc_adv_rot_07_gene_90deg,1,0,3,11,1,1,3 8
+doc_adv_rot_07_gene_90deg,1,0,3,12,1,1,3
+doc_adv_rot_07_gene_90deg,1,0,3,13,1,1,8
+doc_adv_rot_07_gene_90deg,1,0,3,14,1,1,
+doc_adv_rot_07_gene_90deg,1,0,3,15,1,1,
+doc_adv_rot_07_gene_90deg,1,0,3,16,1,1,
+doc_adv_rot_07_gene_90deg,1,0,3,17,1,1,
+doc_adv_rot_07_gene_90deg,1,0,3,18,1,1,
+doc_adv_rot_07_gene_90deg,1,0,3,19,1,1,2 &
+doc_adv_rot_07_gene_90deg,1,0,3,20,1,1,
+doc_adv_rot_07_gene_90deg,1,0,3,21,1,1,
+doc_adv_rot_07_gene_90deg,1,0,3,22,1,1,
+doc_adv_rot_07_gene_90deg,1,0,3,23,1,1,3 =
+doc_adv_rot_07_gene_90deg,1,0,3,24,1,1,o x a 3
+doc_adv_rot_07_gene_90deg,1,0,3,25,1,1,
+doc_adv_rot_07_gene_90deg,1,0,3,26,1,1,g
+doc_adv_rot_07_gene_90deg,1,0,3,27,1,1,
+doc_adv_rot_07_gene_90deg,1,0,3,28,1,1,—
+doc_adv_rot_07_gene_90deg,1,0,3,29,1,1,
+doc_adv_rot_07_gene_90deg,1,0,3,30,1,1,g ; 2 3
+doc_adv_rot_07_gene_90deg,1,0,3,31,1,1,8
+doc_adv_rot_07_gene_90deg,1,0,3,32,1,1,ise] a bie
+doc_adv_rot_07_gene_90deg,1,0,3,33,1,1,
+doc_adv_rot_07_gene_90deg,1,0,3,34,1,1,8 =
+doc_adv_rot_07_gene_90deg,1,0,3,35,1,1,"©, ="
+doc_adv_rot_07_gene_90deg,1,0,3,36,1,1,
+doc_adv_rot_07_gene_90deg,1,0,3,37,1,1,
+doc_adv_rot_07_gene_90deg,1,0,3,38,1,1,8
+doc_adv_rot_07_gene_90deg,1,0,3,39,1,1,o =
+doc_adv_rot_07_gene_90deg,1,0,3,40,1,1,
+doc_adv_rot_07_gene_90deg,1,0,3,41,1,1,BR 5 8.
+doc_adv_rot_07_gene_90deg,1,0,3,42,1,1,~~ bac} 3 =
+doc_adv_rot_07_gene_90deg,1,0,3,43,1,1,
+doc_adv_rot_07_gene_90deg,1,0,3,44,1,1,
+doc_adv_rot_07_gene_90deg,1,0,4,1,2,1,
+doc_adv_rot_07_gene_90deg,1,0,4,2,2,1,= o: & 2 + 5 3 a & g
+doc_adv_rot_07_gene_90deg,1,0,4,3,2,1,3 i
+doc_adv_rot_07_gene_90deg,1,0,4,4,2,1,4 2 = 3
+doc_adv_rot_07_gene_90deg,1,0,4,5,2,1,
+doc_adv_rot_07_gene_90deg,1,0,4,6,2,1,=
+doc_adv_rot_07_gene_90deg,1,0,4,7,2,1,j 3 3 a
+doc_adv_rot_07_gene_90deg,1,0,4,8,2,1,5
+doc_adv_rot_07_gene_90deg,1,0,4,9,2,1,2 3 a
+doc_adv_rot_07_gene_90deg,1,0,4,10,2,1,
+doc_adv_rot_07_gene_90deg,1,0,4,11,2,1,é le & i
+doc_adv_rot_07_gene_90deg,1,0,4,12,2,1,i | = a
+doc_adv_rot_07_gene_90deg,1,0,4,13,2,1,3 & : S
+doc_adv_rot_07_gene_90deg,1,0,4,14,2,1,;
+doc_adv_rot_07_gene_90deg,1,0,4,15,2,1,i 2
+doc_adv_rot_07_gene_90deg,1,0,4,16,2,1,i
+doc_adv_rot_07_gene_90deg,1,0,4,17,2,1,z ; i
+doc_adv_rot_07_gene_90deg,1,0,4,18,2,1,5
+doc_adv_rot_07_gene_90deg,1,0,4,19,2,1,3 3 4
+doc_adv_rot_07_gene_90deg,1,0,4,20,2,1,a g 2 £ a
+doc_adv_rot_07_gene_90deg,1,0,4,21,2,1,i i
+doc_adv_rot_07_gene_90deg,1,0,4,22,2,1,‘ a
+doc_adv_rot_07_gene_90deg,1,0,4,23,2,1,ES
+doc_adv_rot_07_gene_90deg,1,0,4,24,2,1,3 ‘s 3 &
+doc_adv_rot_07_gene_90deg,1,0,4,25,2,1,| ;
+doc_adv_rot_07_gene_90deg,1,0,4,26,2,1,Q id i : 5
+doc_adv_rot_07_gene_90deg,1,0,4,27,2,1,:
+doc_adv_rot_07_gene_90deg,1,0,4,28,2,1,i ! i j
+doc_adv_rot_07_gene_90deg,1,0,4,29,2,1,z 2
+doc_adv_rot_07_gene_90deg,1,0,4,30,2,1,i i
+doc_adv_rot_07_gene_90deg,1,0,4,31,2,1,g 8 5 L
+doc_adv_rot_07_gene_90deg,1,0,4,32,2,1,. =
+doc_adv_rot_07_gene_90deg,1,0,4,33,2,1,i | a
+doc_adv_rot_07_gene_90deg,1,0,4,34,2,1,§ 5 i
+doc_adv_rot_07_gene_90deg,1,0,4,35,2,1,
+doc_adv_rot_07_gene_90deg,1,0,4,36,2,1,
+doc_adv_rot_07_gene_90deg,1,0,4,37,2,1,i = : 3
+doc_adv_rot_07_gene_90deg,1,0,4,38,2,1,i a
+doc_adv_rot_07_gene_90deg,1,0,4,39,2,1,' j
+doc_adv_rot_07_gene_90deg,1,0,4,40,2,1,
+doc_adv_rot_07_gene_90deg,1,0,4,41,2,1,2 I 3 3 f=)
+doc_adv_rot_07_gene_90deg,1,0,4,42,2,1,i i :
+doc_adv_rot_07_gene_90deg,1,0,4,43,2,1,2 2 a Fd 2 : 5 o
+doc_adv_rot_07_gene_90deg,1,0,4,44,1,1,i §
+doc_adv_rot_07_gene_90deg,1,0,5,44,1,1,
+doc_adv_rot_07_gene_90deg,1,0,6,1,1,1,3 c 4 3
+doc_adv_rot_07_gene_90deg,1,0,6,2,1,1,
+doc_adv_rot_07_gene_90deg,1,0,6,3,1,1,3 3 wy
+doc_adv_rot_07_gene_90deg,1,0,6,4,1,1,w =
+doc_adv_rot_07_gene_90deg,1,0,6,5,1,1,
+doc_adv_rot_07_gene_90deg,1,0,6,6,1,1,8 2 Se ar =.
+doc_adv_rot_07_gene_90deg,1,0,6,7,1,1,=
+doc_adv_rot_07_gene_90deg,1,0,6,8,1,1,3 ul
+doc_adv_rot_07_gene_90deg,1,0,6,9,1,1,=
+doc_adv_rot_07_gene_90deg,1,0,6,10,1,1,8
+doc_adv_rot_07_gene_90deg,1,0,6,11,1,1,=
+doc_adv_rot_07_gene_90deg,1,0,6,12,1,1,g
+doc_adv_rot_07_gene_90deg,1,0,6,13,1,1,x 5
+doc_adv_rot_07_gene_90deg,1,0,6,14,1,1,& & wi 5
+doc_adv_rot_07_gene_90deg,1,0,6,15,1,1,uw
+doc_adv_rot_07_gene_90deg,1,0,6,16,1,1,8
+doc_adv_rot_07_gene_90deg,1,0,6,17,1,1,‘3 is 2
+doc_adv_rot_07_gene_90deg,1,0,6,18,1,1,‘8 rad 2 us br
+doc_adv_rot_07_gene_90deg,1,0,6,19,1,1,
+doc_adv_rot_07_gene_90deg,1,0,6,20,1,1,wo & 5
+doc_adv_rot_07_gene_90deg,1,0,6,21,1,1,= = = 5
+doc_adv_rot_07_gene_90deg,1,0,6,22,1,1,wy
+doc_adv_rot_07_gene_90deg,1,0,6,23,1,1,3 bin a
+doc_adv_rot_07_gene_90deg,1,0,6,24,1,1,8 & w =
+doc_adv_rot_07_gene_90deg,1,0,6,25,1,1,ry
+doc_adv_rot_07_gene_90deg,1,0,6,26,1,1,8
+doc_adv_rot_07_gene_90deg,1,0,6,27,1,1,rd
+doc_adv_rot_07_gene_90deg,1,0,6,28,1,1,
+doc_adv_rot_07_gene_90deg,1,0,6,29,1,1,= = w. wy
+doc_adv_rot_07_gene_90deg,1,0,6,30,1,1,3
+doc_adv_rot_07_gene_90deg,1,0,6,31,1,1,
+doc_adv_rot_07_gene_90deg,1,0,6,32,1,1,= = Ww 5
+doc_adv_rot_07_gene_90deg,1,0,6,33,1,1,3 us: 3
+doc_adv_rot_07_gene_90deg,1,0,6,34,1,1,8 8 uw
+doc_adv_rot_07_gene_90deg,1,0,6,35,1,1,8 ui
+doc_adv_rot_07_gene_90deg,1,0,6,36,1,1,Ss = w
+doc_adv_rot_07_gene_90deg,1,0,6,37,1,1,8 4 s uw >
+doc_adv_rot_07_gene_90deg,1,0,6,38,1,1,8
+doc_adv_rot_07_gene_90deg,1,0,6,39,1,1,7 wi 5
+doc_adv_rot_07_gene_90deg,1,0,6,40,1,1,3 w
+doc_adv_rot_07_gene_90deg,1,0,6,41,1,1,g uw
+doc_adv_rot_07_gene_90deg,1,0,6,42,1,1,ua
+doc_adv_rot_07_gene_90deg,1,0,6,43,1,1,w ba
+doc_adv_rot_07_gene_90deg,1,0,6,44,1,1,3 wy
+doc_adv_rot_07_gene_90deg,1,0,7,1,1,1,
+doc_adv_rot_07_gene_90deg,1,0,7,2,1,1,
+doc_adv_rot_07_gene_90deg,1,0,7,3,1,1,
+doc_adv_rot_07_gene_90deg,1,0,7,4,1,1,
+doc_adv_rot_07_gene_90deg,1,0,7,5,1,1,
+doc_adv_rot_07_gene_90deg,1,0,7,6,1,1,
+doc_adv_rot_07_gene_90deg,1,0,7,7,1,1,
+doc_adv_rot_07_gene_90deg,1,0,7,8,1,1,
+doc_adv_rot_07_gene_90deg,1,0,7,9,1,1,
+doc_adv_rot_07_gene_90deg,1,0,7,10,1,1,
+doc_adv_rot_07_gene_90deg,1,0,7,11,1,1,
+doc_adv_rot_07_gene_90deg,1,0,7,12,1,1,
+doc_adv_rot_07_gene_90deg,1,0,7,13,1,1,
+doc_adv_rot_07_gene_90deg,1,0,7,14,1,1,
+doc_adv_rot_07_gene_90deg,1,0,7,15,1,1,
+doc_adv_rot_07_gene_90deg,1,0,7,16,1,1,
+doc_adv_rot_07_gene_90deg,1,0,7,17,1,1,
+doc_adv_rot_07_gene_90deg,1,0,7,18,1,1,
+doc_adv_rot_07_gene_90deg,1,0,7,19,1,1,
+doc_adv_rot_07_gene_90deg,1,0,7,20,1,1,
+doc_adv_rot_07_gene_90deg,1,0,7,21,1,1,
+doc_adv_rot_07_gene_90deg,1,0,7,22,1,1,
+doc_adv_rot_07_gene_90deg,1,0,7,23,2,1,—_ 5 i)
+doc_adv_rot_07_gene_90deg,1,0,7,24,2,1,5 = = o
+doc_adv_rot_07_gene_90deg,1,0,7,25,2,1,5
+doc_adv_rot_07_gene_90deg,1,0,7,26,2,1,
+doc_adv_rot_07_gene_90deg,1,0,7,27,2,1,:
+doc_adv_rot_07_gene_90deg,1,0,7,28,2,1,: S So
+doc_adv_rot_07_gene_90deg,1,0,7,29,2,1,
+doc_adv_rot_07_gene_90deg,1,0,7,30,2,1,
+doc_adv_rot_07_gene_90deg,1,0,7,31,2,1,
+doc_adv_rot_07_gene_90deg,1,0,7,32,2,1,2
+doc_adv_rot_07_gene_90deg,1,0,7,33,2,1,: =
+doc_adv_rot_07_gene_90deg,1,0,7,34,2,1,J :
+doc_adv_rot_07_gene_90deg,1,0,7,35,2,1,3
+doc_adv_rot_07_gene_90deg,1,0,7,36,2,1,
+doc_adv_rot_07_gene_90deg,1,0,7,37,2,1,s
+doc_adv_rot_07_gene_90deg,1,0,7,38,2,1,:
+doc_adv_rot_07_gene_90deg,1,0,7,39,2,1,
+doc_adv_rot_07_gene_90deg,1,0,7,40,2,1,A 3 a =
+doc_adv_rot_07_gene_90deg,1,0,7,41,2,1,o: =
+doc_adv_rot_07_gene_90deg,1,0,7,42,2,1,£ =
+doc_adv_rot_07_gene_90deg,1,0,7,43,2,1,: =
+doc_adv_rot_07_gene_90deg,1,0,7,44,2,1,
+doc_adv_rot_07_gene_90deg,1,0,8,0,1,1,: ak ae 5 id
+doc_adv_rot_07_gene_90deg,1,0,8,1,1,1,a
+doc_adv_rot_07_gene_90deg,1,0,8,2,1,1,
+doc_adv_rot_07_gene_90deg,1,0,8,3,1,1,= 5 = °
+doc_adv_rot_07_gene_90deg,1,0,8,4,1,1,: ES o
+doc_adv_rot_07_gene_90deg,1,0,8,5,1,1,5
+doc_adv_rot_07_gene_90deg,1,0,8,6,1,1,o
+doc_adv_rot_07_gene_90deg,1,0,8,7,1,1,5
+doc_adv_rot_07_gene_90deg,1,0,8,8,1,1,5 = 3
+doc_adv_rot_07_gene_90deg,1,0,8,9,1,1,g 3 S
+doc_adv_rot_07_gene_90deg,1,0,8,10,1,1,
+doc_adv_rot_07_gene_90deg,1,0,8,11,1,1,3
+doc_adv_rot_07_gene_90deg,1,0,8,12,1,1,
+doc_adv_rot_07_gene_90deg,1,0,8,13,1,1,
+doc_adv_rot_07_gene_90deg,1,0,8,14,1,1,
+doc_adv_rot_07_gene_90deg,1,0,8,15,1,1,
+doc_adv_rot_07_gene_90deg,1,0,8,16,1,1,; 3 o
+doc_adv_rot_07_gene_90deg,1,0,8,17,1,1,8 8
+doc_adv_rot_07_gene_90deg,1,0,8,18,1,1,zs 8
+doc_adv_rot_07_gene_90deg,1,0,8,19,1,1,i
+doc_adv_rot_07_gene_90deg,1,0,8,20,1,1,2
+doc_adv_rot_07_gene_90deg,1,0,8,21,1,1,
+doc_adv_rot_07_gene_90deg,1,0,8,22,1,1,: 5
+doc_ablation_dpi_144,1,0,0,0,1,1,1
+doc_ablation_dpi_144,1,0,1,0,1,1,2
+doc_ablation_dpi_144,1,0,2,0,1,1,3
+doc_ablation_dpi_144,1,0,3,0,1,1,4
+doc_ablation_dpi_144,1,0,4,0,1,1,5
+doc_ablation_dpi_144,1,0,5,0,1,1,6
+doc_ablation_dpi_144,1,0,6,0,1,1,
+doc_ablation_dpi_144,1,0,7,0,1,1,
+doc_ablation_dpi_144,1,0,8,0,1,1,
+doc_ablation_dpi_144,1,0,9,0,1,1,

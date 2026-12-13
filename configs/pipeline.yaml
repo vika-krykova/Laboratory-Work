@@ -1,0 +1,28 @@
+# Единственный источник настроек. Переменные окружения не нужны.
+version: "1.0"
+ocr_lang: "eng"          # для русских PDF: "rus+eng" (в Docker-образе пакеты есть)
+render_dpi: 300
+seed: 20261209
+
+router:
+  min_chars: 80            # меньше символов - слоя "нет"
+  min_alnum_share: 0.70    # доля букв+цифр среди непробельных символов
+  max_bad_markers: 5       # U+FFFD и "cid:" - признаки битого слоя
+  hybrid_image_ratio: 0.50 # доля площади под картинкой, после которой слой надо проверять OCR
+  layer_ocr_min_sim: 0.90  # token-F1 "слой vs OCR": ниже - слою не верим
+  unrecognized_min_words: 5
+  unrecognized_min_conf: 0.40   # шкала 0-1 (средняя уверенность Tesseract по словам)
+
+contract:
+  review_conf_threshold: 0.80   # ниже - ячейка/таблица уходит в очередь ручной проверки
+  money_tolerance: 0.01
+  profiles:
+    invoice:
+      columns: [item, qty, price, amount]
+      types: {qty: int, price: decimal, amount: decimal}
+      total_marker: total
+    generic: {}
+
+selection:
+  primary_metric: teds     # по какой метрике выбираем победителя
+  tie_break: cer
