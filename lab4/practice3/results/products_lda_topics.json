@@ -1,0 +1,876 @@
+[
+  {
+    "topic": 1,
+    "label": "Худи и свитшоты",
+    "words": [
+      {
+        "word": "hoodie",
+        "weight": 0.37515461444854736
+      },
+      {
+        "word": "variable",
+        "weight": 0.31093963980674744
+      },
+      {
+        "word": "sweatshirt",
+        "weight": 0.20323731005191803
+      },
+      {
+        "word": "active",
+        "weight": 0.05871877446770668
+      },
+      {
+        "word": "neck",
+        "weight": 0.0029647790361195803
+      },
+      {
+        "word": "tank",
+        "weight": 0.0008170767687261105
+      },
+      {
+        "word": "backpack",
+        "weight": 0.0008170767105184495
+      },
+      {
+        "word": "simple",
+        "weight": 0.0007901798817329109
+      },
+      {
+        "word": "gym",
+        "weight": 0.0007632832275703549
+      },
+      {
+        "word": "weather",
+        "weight": 0.0007632832275703549
+      }
+    ]
+  },
+  {
+    "topic": 2,
+    "label": "Футболки и спортивные бра",
+    "words": [
+      {
+        "word": "endurance",
+        "weight": 0.33175128698349
+      },
+      {
+        "word": "variable",
+        "weight": 0.09847673773765564
+      },
+      {
+        "word": "running",
+        "weight": 0.09680255502462387
+      },
+      {
+        "word": "atomic",
+        "weight": 0.09664110094308853
+      },
+      {
+        "word": "fit",
+        "weight": 0.09603947401046753
+      },
+      {
+        "word": "tee",
+        "weight": 0.08441054075956345
+      },
+      {
+        "word": "neck",
+        "weight": 0.06571827828884125
+      },
+      {
+        "word": "bra",
+        "weight": 0.049027495086193085
+      },
+      {
+        "word": "tank",
+        "weight": 0.005236612167209387
+      },
+      {
+        "word": "fitness",
+        "weight": 0.00143431534525007
+      }
+    ]
+  },
+  {
+    "topic": 3,
+    "label": "Инвентарь для фитнеса и йоги",
+    "words": [
+      {
+        "word": "sprite",
+        "weight": 0.2521612048149109
+      },
+      {
+        "word": "simple",
+        "weight": 0.1265697181224823
+      },
+      {
+        "word": "yoga",
+        "weight": 0.12646840512752533
+      },
+      {
+        "word": "ball",
+        "weight": 0.09512104094028473
+      },
+      {
+        "word": "stasis",
+        "weight": 0.09512104094028473
+      },
+      {
+        "word": "strap",
+        "weight": 0.095062755048275
+      },
+      {
+        "word": "foot",
+        "weight": 0.095062755048275
+      },
+      {
+        "word": "foam",
+        "weight": 0.06363138556480408
+      },
+      {
+        "word": "watch",
+        "weight": 0.0009202654473483562
+      },
+      {
+        "word": "sport",
+        "weight": 0.0008854350890032947
+      }
+    ]
+  },
+  {
+    "topic": 4,
+    "label": "Спортивные часы",
+    "words": [
+      {
+        "word": "watch",
+        "weight": 0.35897308588027954
+      },
+      {
+        "word": "simple",
+        "weight": 0.25015807151794434
+      },
+      {
+        "word": "analog",
+        "weight": 0.12020229548215866
+      },
+      {
+        "word": "sport",
+        "weight": 0.08057788759469986
+      },
+      {
+        "word": "compete",
+        "weight": 0.0408494807779789
+      },
+      {
+        "word": "track",
+        "weight": 0.0408494807779789
+      },
+      {
+        "word": "tote",
+        "weight": 0.0408494807779789
+      },
+      {
+        "word": "endurance",
+        "weight": 0.0017939499812200665
+      },
+      {
+        "word": "jacket",
+        "weight": 0.0015672218287363648
+      },
+      {
+        "word": "summit",
+        "weight": 0.001453146105632186
+      }
+    ]
+  },
+  {
+    "topic": 5,
+    "label": "Сумки и аксессуары",
+    "words": [
+      {
+        "word": "bag",
+        "weight": 0.18275581300258636
+      },
+      {
+        "word": "zip",
+        "weight": 0.17725060880184174
+      },
+      {
+        "word": "simple",
+        "weight": 0.1494639664888382
+      },
+      {
+        "word": "messenger",
+        "weight": 0.13783860206604004
+      },
+      {
+        "word": "full",
+        "weight": 0.13679946959018707
+      },
+      {
+        "word": "shoulder",
+        "weight": 0.09234847128391266
+      },
+      {
+        "word": "tote",
+        "weight": 0.04677380993962288
+      },
+      {
+        "word": "fit",
+        "weight": 0.001922903349623084
+      },
+      {
+        "word": "variable",
+        "weight": 0.0018169776303693652
+      },
+      {
+        "word": "sweatshirt",
+        "weight": 0.0017397328047081828
+      }
+    ]
+  },
+  {
+    "topic": 6,
+    "label": "Фитнес-резинки и мячи",
+    "words": [
+      {
+        "word": "band",
+        "weight": 0.17860575020313263
+      },
+      {
+        "word": "lumaflex",
+        "weight": 0.17860575020313263
+      },
+      {
+        "word": "simple",
+        "weight": 0.12402082234621048
+      },
+      {
+        "word": "kit",
+        "weight": 0.11955181509256363
+      },
+      {
+        "word": "drawstring",
+        "weight": 0.11940205097198486
+      },
+      {
+        "word": "dual",
+        "weight": 0.11914298683404922
+      },
+      {
+        "word": "ball",
+        "weight": 0.0606076680123806
+      },
+      {
+        "word": "variable",
+        "weight": 0.0035989077296108007
+      },
+      {
+        "word": "short",
+        "weight": 0.002313778968527913
+      },
+      {
+        "word": "tee",
+        "weight": 0.001922709634527564
+      }
+    ]
+  },
+  {
+    "topic": 7,
+    "label": "Рюкзаки",
+    "words": [
+      {
+        "word": "backpack",
+        "weight": 0.2882731258869171
+      },
+      {
+        "word": "summit",
+        "weight": 0.21611174941062927
+      },
+      {
+        "word": "simple",
+        "weight": 0.15685971081256866
+      },
+      {
+        "word": "sleeve",
+        "weight": 0.07358293235301971
+      },
+      {
+        "word": "top",
+        "weight": 0.07358293235301971
+      },
+      {
+        "word": "variable",
+        "weight": 0.07245860993862152
+      },
+      {
+        "word": "tee",
+        "weight": 0.002019717823714018
+      },
+      {
+        "word": "jacket",
+        "weight": 0.002019717590883374
+      },
+      {
+        "word": "kit",
+        "weight": 0.0018867464968934655
+      },
+      {
+        "word": "gym",
+        "weight": 0.0018867463804781437
+      }
+    ]
+  },
+  {
+    "topic": 8,
+    "label": "Штаны для йоги",
+    "words": [
+      {
+        "word": "pant",
+        "weight": 0.4278116226196289
+      },
+      {
+        "word": "variable",
+        "weight": 0.21610206365585327
+      },
+      {
+        "word": "yoga",
+        "weight": 0.11674852669239044
+      },
+      {
+        "word": "workout",
+        "weight": 0.08683834969997406
+      },
+      {
+        "word": "parachute",
+        "weight": 0.05812634527683258
+      },
+      {
+        "word": "sport",
+        "weight": 0.029467487707734108
+      },
+      {
+        "word": "top",
+        "weight": 0.01794203743338585
+      },
+      {
+        "word": "short",
+        "weight": 0.0008488095481880009
+      },
+      {
+        "word": "jacket",
+        "weight": 0.0007796945283189416
+      },
+      {
+        "word": "orestes",
+        "weight": 0.0007555812480859458
+      }
+    ]
+  },
+  {
+    "topic": 9,
+    "label": "Разная одежда и аксессуары",
+    "words": [
+      {
+        "word": "variable",
+        "weight": 0.18833708763122559
+      },
+      {
+        "word": "tank",
+        "weight": 0.16701333224773407
+      },
+      {
+        "word": "weather",
+        "weight": 0.16640354692935944
+      },
+      {
+        "word": "purpose",
+        "weight": 0.16640345752239227
+      },
+      {
+        "word": "helios",
+        "weight": 0.08435944467782974
+      },
+      {
+        "word": "endurance",
+        "weight": 0.08435944467782974
+      },
+      {
+        "word": "short",
+        "weight": 0.006996412295848131
+      },
+      {
+        "word": "sports",
+        "weight": 0.002884454559534788
+      },
+      {
+        "word": "capri",
+        "weight": 0.0026204048190265894
+      },
+      {
+        "word": "workout",
+        "weight": 0.0023155133239924908
+      }
+    ]
+  },
+  {
+    "topic": 10,
+    "label": "Сумки и брюки",
+    "words": [
+      {
+        "word": "duffle",
+        "weight": 0.41825515031814575
+      },
+      {
+        "word": "simple",
+        "weight": 0.1754152923822403
+      },
+      {
+        "word": "track",
+        "weight": 0.14204861223697662
+      },
+      {
+        "word": "pant",
+        "weight": 0.0147849190980196
+      },
+      {
+        "word": "variable",
+        "weight": 0.009092152118682861
+      },
+      {
+        "word": "lumatech",
+        "weight": 0.004856994841247797
+      },
+      {
+        "word": "crew",
+        "weight": 0.004856984596699476
+      },
+      {
+        "word": "tee",
+        "weight": 0.0048415460623800755
+      },
+      {
+        "word": "fitness",
+        "weight": 0.004155679140239954
+      },
+      {
+        "word": "neck",
+        "weight": 0.0040969387628138065
+      }
+    ]
+  },
+  {
+    "topic": 11,
+    "label": "Футболки и худи",
+    "words": [
+      {
+        "word": "neck",
+        "weight": 0.2146775871515274
+      },
+      {
+        "word": "tee",
+        "weight": 0.2111235111951828
+      },
+      {
+        "word": "lumatech",
+        "weight": 0.18744677305221558
+      },
+      {
+        "word": "variable",
+        "weight": 0.11387642472982407
+      },
+      {
+        "word": "ryker",
+        "weight": 0.09460246562957764
+      },
+      {
+        "word": "crew",
+        "weight": 0.09427887946367264
+      },
+      {
+        "word": "compete",
+        "weight": 0.0032452947925776243
+      },
+      {
+        "word": "hoodie",
+        "weight": 0.0029647627379745245
+      },
+      {
+        "word": "full",
+        "weight": 0.001971642719581723
+      },
+      {
+        "word": "zip",
+        "weight": 0.001971642719581723
+      }
+    ]
+  },
+  {
+    "topic": 12,
+    "label": "Свитшоты и пуловеры",
+    "words": [
+      {
+        "word": "pullover",
+        "weight": 0.4979113042354584
+      },
+      {
+        "word": "variable",
+        "weight": 0.1897670328617096
+      },
+      {
+        "word": "sweatshirt",
+        "weight": 0.08507368713617325
+      },
+      {
+        "word": "sleeve",
+        "weight": 0.08507368713617325
+      },
+      {
+        "word": "backpack",
+        "weight": 0.002335118129849434
+      },
+      {
+        "word": "tank",
+        "weight": 0.0023351176641881466
+      },
+      {
+        "word": "simple",
+        "weight": 0.002258249092847109
+      },
+      {
+        "word": "weather",
+        "weight": 0.0021813816856592894
+      },
+      {
+        "word": "gym",
+        "weight": 0.0021813816856592894
+      },
+      {
+        "word": "light",
+        "weight": 0.0021813816856592894
+      }
+    ]
+  },
+  {
+    "topic": 13,
+    "label": "Майки и спортивные бра",
+    "words": [
+      {
+        "word": "gym",
+        "weight": 0.398327499628067
+      },
+      {
+        "word": "variable",
+        "weight": 0.17049340903759003
+      },
+      {
+        "word": "tank",
+        "weight": 0.12047255784273148
+      },
+      {
+        "word": "sports",
+        "weight": 0.12019678950309753
+      },
+      {
+        "word": "bra",
+        "weight": 0.080713652074337
+      },
+      {
+        "word": "evercool",
+        "weight": 0.040880851447582245
+      },
+      {
+        "word": "pant",
+        "weight": 0.002519445028156042
+      },
+      {
+        "word": "tee",
+        "weight": 0.0020105240400880575
+      },
+      {
+        "word": "endurance",
+        "weight": 0.0011959834955632687
+      },
+      {
+        "word": "sweatshirt",
+        "weight": 0.0011959830299019814
+      }
+    ]
+  },
+  {
+    "topic": 14,
+    "label": "Футболки (Tees)",
+    "words": [
+      {
+        "word": "tee",
+        "weight": 0.4413696229457855
+      },
+      {
+        "word": "variable",
+        "weight": 0.19901078939437866
+      },
+      {
+        "word": "evercool",
+        "weight": 0.08477926254272461
+      },
+      {
+        "word": "fitness",
+        "weight": 0.08472726494073868
+      },
+      {
+        "word": "heattec",
+        "weight": 0.0567999966442585
+      },
+      {
+        "word": "sleeve",
+        "weight": 0.05674797296524048
+      },
+      {
+        "word": "helios",
+        "weight": 0.028768742457032204
+      },
+      {
+        "word": "endurance",
+        "weight": 0.002324249129742384
+      },
+      {
+        "word": "orestes",
+        "weight": 0.0009836750105023384
+      },
+      {
+        "word": "yoga",
+        "weight": 0.0008000363013707101
+      }
+    ]
+  },
+  {
+    "topic": 15,
+    "label": "Куртки и брюки (Capri)",
+    "words": [
+      {
+        "word": "jacket",
+        "weight": 0.4390225410461426
+      },
+      {
+        "word": "variable",
+        "weight": 0.2735215723514557
+      },
+      {
+        "word": "capri",
+        "weight": 0.17699363827705383
+      },
+      {
+        "word": "tone",
+        "weight": 0.05957313999533653
+      },
+      {
+        "word": "gym",
+        "weight": 0.0009723023395054042
+      },
+      {
+        "word": "pullover",
+        "weight": 0.0009637860348448157
+      },
+      {
+        "word": "running",
+        "weight": 0.0008317594765685499
+      },
+      {
+        "word": "tank",
+        "weight": 0.0008289673132821918
+      },
+      {
+        "word": "sweatshirt",
+        "weight": 0.0008289671968668699
+      },
+      {
+        "word": "light",
+        "weight": 0.000774390937294811
+      }
+    ]
+  },
+  {
+    "topic": 16,
+    "label": "Шорты",
+    "words": [
+      {
+        "word": "short",
+        "weight": 0.48060017824172974
+      },
+      {
+        "word": "variable",
+        "weight": 0.18942447006702423
+      },
+      {
+        "word": "running",
+        "weight": 0.16541506350040436
+      },
+      {
+        "word": "compression",
+        "weight": 0.047698624432086945
+      },
+      {
+        "word": "light",
+        "weight": 0.04769846796989441
+      },
+      {
+        "word": "fit",
+        "weight": 0.024181082844734192
+      },
+      {
+        "word": "zip",
+        "weight": 0.0034318077377974987
+      },
+      {
+        "word": "jacket",
+        "weight": 0.0025101122446358204
+      },
+      {
+        "word": "gym",
+        "weight": 0.0009942713659256697
+      },
+      {
+        "word": "cooltech",
+        "weight": 0.0008444348932243884
+      }
+    ]
+  },
+  {
+    "topic": 17,
+    "label": "Майки (Tanks)",
+    "words": [
+      {
+        "word": "tank",
+        "weight": 0.3416008949279785
+      },
+      {
+        "word": "variable",
+        "weight": 0.22792230546474457
+      },
+      {
+        "word": "fitness",
+        "weight": 0.1917782723903656
+      },
+      {
+        "word": "fleece",
+        "weight": 0.07410472631454468
+      },
+      {
+        "word": "hooded",
+        "weight": 0.04964497685432434
+      },
+      {
+        "word": "cooltech",
+        "weight": 0.04945686087012291
+      },
+      {
+        "word": "compete",
+        "weight": 0.0251678004860878
+      },
+      {
+        "word": "jacket",
+        "weight": 0.0008056326769292355
+      },
+      {
+        "word": "elements",
+        "weight": 0.0007529424037784338
+      },
+      {
+        "word": "pant",
+        "weight": 0.0006908134091645479
+      }
+    ]
+  },
+  {
+    "topic": 18,
+    "label": "Спортивные бра и топы",
+    "words": [
+      {
+        "word": "top",
+        "weight": 0.158372700214386
+      },
+      {
+        "word": "variable",
+        "weight": 0.14835016429424286
+      },
+      {
+        "word": "elements",
+        "weight": 0.13962309062480927
+      },
+      {
+        "word": "bra",
+        "weight": 0.09362252056598663
+      },
+      {
+        "word": "shell",
+        "weight": 0.09362252056598663
+      },
+      {
+        "word": "trek",
+        "weight": 0.09321677684783936
+      },
+      {
+        "word": "orestes",
+        "weight": 0.09321664273738861
+      },
+      {
+        "word": "compete",
+        "weight": 0.0916295126080513
+      },
+      {
+        "word": "fitness",
+        "weight": 0.010151255875825882
+      },
+      {
+        "word": "hoodie",
+        "weight": 0.0034969665575772524
+      }
+    ]
+  },
+  {
+    "topic": 19,
+    "label": "Шорты и йога-аксессуары",
+    "words": [
+      {
+        "word": "yoga",
+        "weight": 0.5129565000534058
+      },
+      {
+        "word": "short",
+        "weight": 0.22986266016960144
+      },
+      {
+        "word": "variable",
+        "weight": 0.1551361382007599
+      },
+      {
+        "word": "bag",
+        "weight": 0.0020753315184265375
+      },
+      {
+        "word": "simple",
+        "weight": 0.0019140355288982391
+      },
+      {
+        "word": "tee",
+        "weight": 0.0018200179329141974
+      },
+      {
+        "word": "neck",
+        "weight": 0.001714136335067451
+      },
+      {
+        "word": "pant",
+        "weight": 0.0017141351709142327
+      },
+      {
+        "word": "sprite",
+        "weight": 0.00171413435600698
+      },
+      {
+        "word": "jacket",
+        "weight": 0.0017117212992161512
+      }
+    ]
+  }
+]

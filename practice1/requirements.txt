@@ -1,0 +1,4 @@
+requests>=2.31,<3
+beautifulsoup4>=4.12,<5
+tabulate>=0.9,<1
+warcio>=1.7.4,<2

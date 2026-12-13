@@ -1,0 +1,63 @@
+{
+  "_подсказка": "впишите название каждой темы по ключевым словам и запустите с --labels",
+  "lda": {
+    "1": "Худи и свитшоты",
+    "2": "Футболки и спортивные бра",
+    "3": "Инвентарь для фитнеса и йоги",
+    "4": "Спортивные часы",
+    "5": "Сумки и аксессуары",
+    "6": "Фитнес-резинки и мячи",
+    "7": "Рюкзаки",
+    "8": "Штаны для йоги",
+    "9": "Разная одежда и аксессуары",
+    "10": "Сумки и брюки",
+    "11": "Футболки и худи",
+    "12": "Свитшоты и пуловеры",
+    "13": "Майки и спортивные бра",
+    "14": "Футболки (Tees)",
+    "15": "Куртки и брюки (Capri)",
+    "16": "Шорты",
+    "17": "Майки (Tanks)",
+    "18": "Спортивные бра и топы",
+    "19": "Шорты и йога-аксессуары"
+  },
+  "nmf": {
+    "1": "Спортивные майки (Tanks)",
+    "2": "Брюки и штаны для йоги/фитнеса",
+    "3": "Футболки (Tees)",
+    "4": "Шорты",
+    "5": "Худи и свитшоты",
+    "6": "Куртки и ветровки"
+  },
+  "_ключевые_слова": {
+    "lda": {
+      "1": "hoodie, sweatshirt, active, neck",
+      "2": "endurance, running, atomic, bra",
+      "3": "sprite, yoga, ball, strap",
+      "4": "watch, analog, sport, tote",
+      "5": "bag, zip, messenger, shoulder",
+      "6": "band, lumaflex, kit, drawstring",
+      "7": "backpack, summit, sleeve, top",
+      "8": "pant, yoga, workout, parachute",
+      "9": "variable, tank, weather, purpose",
+      "10": "duffle, track, pant, lumatech",
+      "11": "neck, tee, lumatech, ryker",
+      "12": "pullover, sweatshirt, sleeve, backpack",
+      "13": "gym, tank, sports, bra",
+      "14": "tee, evercool, fitness, heattec",
+      "15": "jacket, capri, tone, pullover",
+      "16": "short, running, compression, light",
+      "17": "tank, fitness, fleece, hooded",
+      "18": "top, elements, bra, shell",
+      "19": "yoga, short, bag, tee"
+    },
+    "nmf": {
+      "1": "tank, fitness, gym, endurance",
+      "2": "pant, yoga, gym, parachute",
+      "3": "tee, fitness, endurance, evercool",
+      "4": "short, running, yoga, drawstring",
+      "5": "hoodie, pullover, sweatshirt, compete",
+      "6": "jacket, zip, fleece, elements"
+    }
+  }
+}
